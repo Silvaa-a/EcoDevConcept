@@ -1,0 +1,8 @@
+# SECTION BEGIN Content Security Policy
+Header set Content-Security-Policy "script-src 'self'; object-src 'none';"
+# SECTION END Content Security Policy
+
+
+
+
+(A rajouter si sa bug dans HTACCESS FTP)
